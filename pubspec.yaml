@@ -1,15 +1,16 @@
-name: zoom_tutorial
-description: "A new Flutter project."
-publish_to: 'none'
+name: flutter_360_image_viewer
+description: "A beautiful 360° panorama image viewer with upload functionality."
+publish_to: "none"
 version: 0.1.0
 
 environment:
-  sdk: '>=3.3.2 <4.0.0'
+  sdk: ">=3.3.2 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
   panorama_viewer: ^1.0.4
+  image_picker: ^1.0.7
 
 dev_dependencies:
   flutter_test:

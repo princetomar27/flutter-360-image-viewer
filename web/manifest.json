@@ -1,6 +1,6 @@
 {
-    "name": "zoom_tutorial",
-    "short_name": "zoom_tutorial",
+      "name": "360° Panorama Viewer",
+  "short_name": "Panorama Viewer",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
